@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<UnitType type="structure" unitType="pResidence" civ="Plymouth">
+	<DisplayName>Residence</DisplayName>
+	<Acknowledgement>residence</Acknowledgement>
+	<Commands/>
+	<Cost>
+		<Resource type="common ore" amount="400"/>
+	</Cost>
+	<Staff workers="1" scientists="0"/>
+	<Stats hp="800" buildTime="500" sightRange="5" armor="none" needsConnection="true"/>
+	<Footprint>STRUCT_2_BY_2</Footprint>
+</UnitType>
